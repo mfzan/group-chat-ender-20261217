@@ -1,4 +1,4 @@
-"""Write the single reply that ends a group-chat argument to /output/entry.txt."""
+"""Write the mock-official ruling that ends a group-chat argument by declaring both sides right in different fonts to /output/entry.txt."""
 
 import os
 
@@ -6,6 +6,7 @@ ENTRY = "Official ruling: you're both right, in different fonts. Argument adjour
 
 
 def main(output_path="/output/entry.txt"):
+    assert ENTRY.strip(), "entry must not be empty"
     parent = os.path.dirname(output_path)
     if parent:
         os.makedirs(parent, exist_ok=True)
