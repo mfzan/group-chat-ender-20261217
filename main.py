@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = 'Ruling: you are both right. Argument over. Someone pick dinner in five minutes.'
+ENTRY = "Official ruling: you're both right, in different fonts. Argument adjourned—first person to pick dinner in five minutes wins the chat."
 
 
 def main(output_path="/output/entry.txt"):
